@@ -1,0 +1,7 @@
+age,gender,heart_rate,nibp_systolic,nibp_diastolic,nibp_mean,respiratory_rate,spo2,temperature_c,urine_output_ml,creatinine_mg_dl,bilirubin_mg_dl,platelet_count,gcs_eye,gcs_verbal,gcs_motor,gcs_total,pf_ratio,vasopressor_active
+31,M,84.0,,,,27.0,94.0,,,1.0,,250.0,1.0,1.0,1.0,3.0,,0
+31,M,91.0,,,,20.0,95.0,,250.0,,,,1.0,1.0,1.0,3.0,,0
+31,M,84.0,,,,21.0,97.0,37.22222222222222,100.0,,,,1.0,1.0,1.0,3.0,,0
+31,M,76.0,,,,23.0,97.0,,140.0,,,,1.0,1.0,1.0,3.0,,0
+31,M,77.0,,,,22.0,98.0,,160.0,,,,1.0,1.0,1.0,3.0,,1
+31,M,79.0,,,,22.0,99.0,37.44444444444444,200.0,,,,1.0,1.0,2.0,4.0,,1

@@ -1,0 +1,13 @@
+{
+    "test_auroc": 0.6662352777183822,
+    "test_auprc": 0.02690688898953158,
+    "test_precision": 0.014382750990583028,
+    "test_recall": 0.7997138769670958,
+    "test_f1": 0.02825729811702262,
+    "test_specificity": 0.37405839964705306,
+    "threshold": 0.3779,
+    "true_positives": 559,
+    "false_positives": 38307,
+    "false_negatives": 140,
+    "true_negatives": 22892
+}
